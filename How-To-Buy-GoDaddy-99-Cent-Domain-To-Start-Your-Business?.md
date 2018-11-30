@@ -109,14 +109,14 @@ Here we will show you how to point to a web hosting, such as D﻿igitalOcean.
 * ns1.digitalocean.com
 * ns2.digitalocean.com
 * ns3.digitalocean.com
-### ![Choosing nameserver type to custom, and the DigitalOcean nameservers are following](https://1.bp.blogspot.com/-7GMEMB4OzDQ/XAAh7fhFpEI/AAAAAAAAALw/0Z81CQP0X9ceAKXtdY-KOG2rGBQ13ZZXQCLcBGAs/s1600/Choosing%2Bnameserver.jpg)
+![Choosing nameserver type to custom, and the DigitalOcean nameservers are following](https://1.bp.blogspot.com/-7GMEMB4OzDQ/XAAh7fhFpEI/AAAAAAAAALw/0Z81CQP0X9ceAKXtdY-KOG2rGBQ13ZZXQCLcBGAs/s1600/Choosing%2Bnameserver.jpg)
 
 4. Once you have entered all the nameservers, you can hit Save to finish.
 
 5. ​Now we need to go to the DigitalOcean control panel to configure Networking section so that your server IP connect to your domain name.
 
-​[https://www.newcoupon.net/godaddy-renewal-coupon.html](GoDaddy renewal promo code)
-It is important that remember to renew your domain name when it expires.
+### GoDaddy renewal promo code
+It is important that remember to [GoDaddy Renewal Promo Codes](https://www.newcoupon.net/godaddy-renewal-coupon.html) when it expires.
 
 ​This is a $0.99 domain registration just for .COM. However, it does not mean its pricing is $0.99/year when you renew this domain name.
 
