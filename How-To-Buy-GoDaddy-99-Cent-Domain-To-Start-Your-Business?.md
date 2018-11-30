@@ -133,10 +133,13 @@ There’s no doubt that you can transfer your domain to any domain registrar. Fo
 1. Visit https://﻿﻿ww﻿﻿w.﻿namecheap.com and click on Domain->Transfer.
 
 2. ​Log in to your GoDaddy Domain Settings. Select the domain you want to transfer. Click Get authorization code. The email containing the code will be sent to the email address of domain contact.
+
 ![Transfering Your Domain](https://1.bp.blogspot.com/-nBfBjOAymok/XAAiqNBU05I/AAAAAAAAAL4/7C6O3pVW8jw3RpF9tzRQH7aR6QNx9VPlgCLcBGAs/s1600/transfer%2Ba%2Bdomain%2Bfrom%2BGoDaddy%2Bto%2BNamecheap.png)
 
 Once you have received your authorization code, you may initiate the transfer to Namecheap.
+
 ![authorization code](https://3.bp.blogspot.com/-G2nS1BS9wAI/XAAi2Vm0jCI/AAAAAAAAAL8/La0KKWZY4oIdeqFMDN_b_07l_3v7tn0bACLcBGAs/s1600/authorization%2Bcode.jpg)
+
 3.  Enter your domain into the search bar at Namecheap, click "Transfer". Then enter the authorization code. Add the transfer to the cart and check out this order.
 
 4. After you finished purchase, an approval email will be sent to the domain contact email. This email is for confirming this transfer. You need to select "I approve" on the bottom of email page.
